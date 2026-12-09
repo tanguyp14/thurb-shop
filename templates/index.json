@@ -151,15 +151,16 @@
         "infos_blocks_gBzEnR": {
           "type": "infos_blocks",
           "settings": {
-            "video_bg": "shopify://files/videos/0902(3).mov",
+            "video_bg": "shopify://files/videos/Séquence 3.mp4",
             "text_infos": "thurbshop",
             "text_url": "shopify://collections/all"
           }
         },
         "infos_blocks_yfcVNy": {
           "type": "infos_blocks",
+          "disabled": true,
           "settings": {
-            "image_bg": "shopify://shop_images/FLBANN_0bcb32f5-3a46-4b2f-8612-7c9b4eb06265.png",
+            "image_bg": "shopify://shop_images/Plan_de_travail_18_3x_56734cb9-2b45-45d3-8f08-4ea7d652e7fb.png",
             "text_infos": "firstlove market",
             "text_url": "shopify://collections/firstlove-market"
           }
@@ -381,6 +382,110 @@
         "blurred_reflection": false,
         "reflection_opacity": 75,
         "padding-block-start": 0,
+        "padding-block-end": 40
+      }
+    },
+    "hero_kbpfzF": {
+      "type": "hero",
+      "blocks": {
+        "text_YRpRj4": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>New arrivals</h1>",
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "h1",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_EKGTrT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Made with care and unconditionally loved by our customers.</p>",
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 32,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "button_RiwM6z": {
+          "type": "button",
+          "name": "t:names.button",
+          "settings": {
+            "label": "Shop Now",
+            "link": "shopify://collections/all",
+            "open_in_new_tab": false,
+            "style_class": "button",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_YRpRj4",
+        "text_EKGTrT",
+        "button_RiwM6z"
+      ],
+      "disabled": true,
+      "name": "t:names.hero",
+      "settings": {
+        "media_type_1": "video",
+        "video_1": "shopify://files/videos/Séquence 3.mp4",
+        "media_type_2": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "large",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-5",
+        "toggle_overlay": true,
+        "overlay_color": "#00000026",
+        "overlay_style": "gradient",
+        "gradient_direction": "to top",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 40,
         "padding-block-end": 40
       }
     },
@@ -1250,6 +1355,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "t:names.products_carousel",
       "settings": {
         "collection": "masterpieces",
@@ -3444,6 +3550,7 @@
     "tylt_double_visio_RzGqMV",
     "hero_ABjfUV",
     "hero_PaKt63",
+    "hero_kbpfzF",
     "marquee_kjnjWD",
     "section_h8D6HY",
     "product_list_8FTidh",
